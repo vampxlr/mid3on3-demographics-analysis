@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Midwest 3 on 3 — Player registrant demographics by graduation year across 2025 and 2026 seasons. 22,231 total records analyzed.">
+  <title>Midwest 3 on 3 — Registrant Demographics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+
+  <!-- ══ COVER BAND ══ -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="pill pill-orange">Registrant Demographics Report</span>
+        <span class="pill pill-navy">🏀 Established 1997</span>
+      </div>
+      <h1>Midwest 3 on 3 — Player Demographics</h1>
+      <p class="lede">2032 is the biggest graduation cohort we've ever had — and the 2026 season is shifting older,
+        toward 2033–2035.</p>
+      <div class="hero-meta">
+        <div class="hero-stat">
+          <span class="hs-val">22,231</span>
+          <span class="hs-label">Total Registrants</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="hs-val">10,747</span>
+          <span class="hs-label">2025 Season</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="hs-val">2,877</span>
+          <span class="hs-label">2026 (in progress)</span>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-stat">
+          <span class="hs-val">8 yrs</span>
+          <span class="hs-label">Data span</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ TL;DR ══ -->
+  <div class="tldr-band">
+    <div class="tldr-inner">
+      <span class="tldr-label">TL;DR:</span>
+      <ul class="tldr-bullets">
+        <li>2025 was the strongest season on record — 10,747 registrants, up 11% from 2024's 9,695.</li>
+        <li>Grad year 2032 (current 8th graders) is the #1 cohort all-time — 2,588 combined registrants across boys and
+          girls.</li>
+        <li>The 2026 season is skewing older: the 2033–2035 cohort holds a bigger share than at the same point in 2025.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ══ STICKY TABS ══ -->
+  <nav class="tabs-wrap" role="navigation" aria-label="Report sections">
+    <div class="tabs">
+      <button id="tab-overview" class="tab active" onclick="showTab('overview', this)">Overview</button>
+      <button id="tab-season2025" class="tab" onclick="showTab('season2025', this)">2025 Season</button>
+      <button id="tab-season2026" class="tab" onclick="showTab('season2026', this)">2026 Season</button>
+      <button id="tab-trends" class="tab" onclick="showTab('trends', this)">Year Trends</button>
+    </div>
+  </nav>
+
+  <!-- ══ MAIN CONTENT ══ -->
+  <main class="content">
+
+    <!-- OVERVIEW -->
+    <section class="section active" id="overview">
+      <h2>All-Time Numbers</h2>
+
+      <div class="finding-card">
+        <span class="fc-icon">💡</span>
+        <div class="fc-body">
+          <div class="fc-tag">Bottom line</div>
+          <div class="fc-text">Grad year 2032 is the single biggest player cohort we've ever seen — 1,481 boys and 1,107
+            girls across all seasons combined.</div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">Total Registrants</div>
+          <div class="val">22,231</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">2025 Season</div>
+          <div class="val">10,747</div>
+          <div class="sub">Most ever recorded</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">2026 Season</div>
+          <div class="val">2,877</div>
+          <div class="sub">Season in progress</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Boys (all-time)</div>
+          <div class="val">11,450</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Girls (all-time)</div>
+          <div class="val">7,233</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Top Grad Year</div>
+          <div class="val">2032</div>
+          <div class="sub">Boys + Girls combined</div>
+        </div>
+      </div>
+
+      <div class="age-insight">
+        <h3>Top Age Groups — All Time (by Graduation Year)</h3>
+        <div class="age-insight-grid">
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2032</div>
+            <div class="count">2,588 registrants</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2031</div>
+            <div class="count">2,194 registrants</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2030</div>
+            <div class="count">2,166 registrants</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2033</div>
+            <div class="count">1,962 registrants</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2029</div>
+            <div class="count">1,724 registrants</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2034</div>
+            <div class="count">1,579 registrants</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>Boys peak at the 2032 cohort — the program's biggest single group</h3>
+          <p class="chart-sub">All-time boys registrants per graduation cohort</p>
+          <div class="chart-wrap"><canvas id="allBoysChart"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>Girls follow the same 2032 peak, with strong numbers from 2029–2033</h3>
+          <p class="chart-sub">All-time girls registrants per graduation cohort</p>
+          <div class="chart-wrap"><canvas id="allGirlsChart"></canvas></div>
+        </div>
+        <div class="chart-card" style="grid-column:1/-1">
+          <h3>The 2029–2033 window is the sweet spot — heaviest participation for both boys and girls</h3>
+          <p class="chart-sub">Side-by-side comparison across all graduation cohorts (all-time)</p>
+          <div class="chart-wrap" style="height:360px"><canvas id="combinedChart"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2025 SEASON -->
+    <section class="section" id="season2025">
+      <h2>2025 Season</h2>
+
+      <div class="finding-card">
+        <span class="fc-icon">🏆</span>
+        <div class="fc-body">
+          <div class="fc-tag">Bottom line</div>
+          <div class="fc-text">2025 was the strongest season on record — 10,747 registrants, led by grad year 2032 with
+            887 boys and 739 girls.</div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">Total 2025</div>
+          <div class="val">10,747</div>
+          <div class="delta-up">▲ Best season on record</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Boys 2025</div>
+          <div class="val">5,823</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Girls 2025</div>
+          <div class="val">3,647</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Top Grad Year</div>
+          <div class="val">2032</div>
+          <div class="sub">887 boys + 739 girls</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">2nd Top Year</div>
+          <div class="val">2033</div>
+          <div class="sub">748 boys + 585 girls</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">3rd Top Year</div>
+          <div class="val">2031</div>
+          <div class="sub">734 boys + 409 girls</div>
+        </div>
+      </div>
+
+      <div class="age-insight">
+        <h3>2025 Season — Hottest Age Groups</h3>
+        <div class="age-insight-grid">
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2032</div>
+            <div class="count">Boys: 887 &nbsp;·&nbsp; Girls: 739</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2033</div>
+            <div class="count">Boys: 748 &nbsp;·&nbsp; Girls: 585</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2031</div>
+            <div class="count">Boys: 734 &nbsp;·&nbsp; Girls: 409</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2030</div>
+            <div class="count">Boys: 689 &nbsp;·&nbsp; Girls: 349</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2034</div>
+            <div class="count">Boys: 641 &nbsp;·&nbsp; Girls: 430</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2035</div>
+            <div class="count">Boys: 430 &nbsp;·&nbsp; Girls: 219</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>2025 boys peaked at 2032 — the 2031–2034 window drove the season <span
+              class="badge badge-boys">Boys</span></h3>
+          <p class="chart-sub">Which graduation cohorts had the most boys registered in 2025</p>
+          <div class="chart-wrap"><canvas id="b2025Chart"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>2025 girls mirrored boys — 2032 led, with 2031 and 2033 close behind <span
+              class="badge badge-girls">Girls</span></h3>
+          <p class="chart-sub">Which graduation cohorts had the most girls registered in 2025</p>
+          <div class="chart-wrap"><canvas id="g2025Chart"></canvas></div>
+        </div>
+        <div class="chart-card" style="grid-column:1/-1">
+          <h3>Boys outnumber girls across every cohort — the gap is widest at 2031</h3>
+          <p class="chart-sub">Grouped comparison of graduation cohorts in the 2025 season</p>
+          <div class="chart-wrap" style="height:360px"><canvas id="comb2025Chart"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2026 SEASON -->
+    <section class="section" id="season2026">
+      <h2>2026 Season <span class="pill pill-watch" style="font-size:.7rem;vertical-align:middle;margin-left:8px">In
+          Progress</span></h2>
+
+      <div class="finding-card">
+        <span class="fc-icon">📈</span>
+        <div class="fc-body">
+          <div class="fc-tag">Bottom line</div>
+          <div class="fc-text">The 2026 season is skewing older — 2033 is now the top boys cohort (321) and 2034 leads
+            girls (254), both a year older than 2025's leaders.</div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">Total 2026</div>
+          <div class="val">2,877</div>
+          <div class="sub">Season in progress</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Boys 2026</div>
+          <div class="val">1,786</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Girls 2026</div>
+          <div class="val">1,006</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Top Boys Year</div>
+          <div class="val">2033</div>
+          <div class="sub">321 registrants</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Top Girls Year</div>
+          <div class="val">2034</div>
+          <div class="sub">254 registrants</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Trend Shift</div>
+          <div class="val" style="font-size:1.8rem">↑ Older</div>
+          <div class="sub">Older cohorts growing</div>
+        </div>
+      </div>
+
+      <div class="age-insight">
+        <h3>2026 Season — Leading Age Groups</h3>
+        <div class="age-insight-grid">
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2033</div>
+            <div class="count">Boys: 321 &nbsp;·&nbsp; Girls: 169</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2032</div>
+            <div class="count">Boys: 308 &nbsp;·&nbsp; Girls: 206</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2034</div>
+            <div class="count">Boys: 284 &nbsp;·&nbsp; Girls: 254</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2035</div>
+            <div class="count">Boys: 251 &nbsp;·&nbsp; Girls: 136</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2031</div>
+            <div class="count">Boys: 182 &nbsp;·&nbsp; Girls: 77</div>
+          </div>
+          <div class="age-item">
+            <div class="grade">Grad Year</div>
+            <div class="year">2036</div>
+            <div class="count">Boys: 148 &nbsp;·&nbsp; Girls: 40</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card">
+          <h3>2026 boys top at 2033 — one cohort older than last year's leader <span
+              class="badge badge-boys">Boys</span></h3>
+          <p class="chart-sub">Boys graduation cohorts registered so far in 2026</p>
+          <div class="chart-wrap"><canvas id="b2026Chart"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>2026 girls are most active at 2034 — the oldest top cohort we've seen <span
+              class="badge badge-girls">Girls</span></h3>
+          <p class="chart-sub">Girls graduation cohorts registered so far in 2026</p>
+          <div class="chart-wrap"><canvas id="g2026Chart"></canvas></div>
+        </div>
+        <div class="chart-card" style="grid-column:1/-1">
+          <h3>The 2032–2035 band dominates 2026 registrations for both boys and girls</h3>
+          <p class="chart-sub">Grouped comparison of graduation cohorts in the 2026 season</p>
+          <div class="chart-wrap" style="height:360px"><canvas id="comb2026Chart"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRENDS -->
+    <section class="section" id="trends">
+      <h2>Year-Over-Year Trends</h2>
+
+      <div class="finding-card">
+        <span class="fc-icon">🚀</span>
+        <div class="fc-body">
+          <div class="fc-tag">Bottom line</div>
+          <div class="fc-text">The program grew 11% from 2024 to 2025 — the biggest single-year jump since 2022. The
+            2026 season is tracking on pace if registrations continue at current rate.</div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">2024 → 2025 Growth</div>
+          <div class="val">+11%</div>
+          <div class="delta-up">▲ 1,052 more registrants</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">2024 Season</div>
+          <div class="val">9,695</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">2025 Season</div>
+          <div class="val">10,747</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">2026 (so far)</div>
+          <div class="val">2,877</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Program Started</div>
+          <div class="val">2019</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Data Span</div>
+          <div class="val">8 yrs</div>
+        </div>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card" style="grid-column:1/-1">
+          <h3>Total registrants per season grew 11% from 2024 to 2025 — the strongest year yet</h3>
+          <p class="chart-sub">Year-over-year growth of the Midwest 3 on 3 program (2019–2026)</p>
+          <div class="chart-wrap"><canvas id="growthChart"></canvas></div>
+        </div>
+        <div class="chart-card" style="grid-column:1/-1">
+          <h3>The 2026 season is skewing older — the 2033–2035 cohort is a bigger share than in 2025</h3>
+          <p class="chart-sub">2025 vs 2026 age-group mix as % of each season's total registrations</p>
+          <div class="chart-wrap" style="height:380px"><canvas id="compareChart"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <strong>Midwest 3 on 3</strong> · Registrant Demographics Report · Data span: 2019–2026<br>
+    22,231 total records · Source: registration export · <em>2026 season in progress — numbers will grow</em>
+  </footer>
+
+  <script src="charts.js"></script>
+</body>
+
+</html>
